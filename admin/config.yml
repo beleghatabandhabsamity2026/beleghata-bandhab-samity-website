@@ -1,11 +1,11 @@
 backend:
   name: github
-  repo: YOUR_GITHUB_USERNAME/beleghata-bandhab-samity-website
+  repo: beleghatabandhabsamity2026/beleghata-bandhab-samity-website
   branch: main
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
-site_url: "https://beleghatabandhabsamity.in"
-display_url: "https://beleghatabandhabsamity.in"
+site_url: "https://beleghatabandhab-samity.in"
+display_url: "https://beleghatabandhab-samity.in"
 locale: "en"
 publish_mode: simple
 collections:
