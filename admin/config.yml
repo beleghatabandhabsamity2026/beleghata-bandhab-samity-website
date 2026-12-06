@@ -17,7 +17,8 @@ collections:
         file: data/content.json
         format: json
         fields:
-          - {label: Organisation name, name: brand_name, widget: string}
+          - {label: Organisation name English, name: brand_name, widget: string}
+          - {label: Organisation name Bengali, name: brand_name_bn, widget: string}
           - {label: Tagline English, name: tagline_en, widget: string}
           - {label: Tagline Bengali, name: tagline_bn, widget: string}
           - {label: Home title English, name: hero_title_en, widget: string}
