@@ -59,22 +59,22 @@
   "gallery_title_bn": "আমাদের উৎসবের কিছু মুহূর্ত",
   "gallery_items": [
     {
-      "title": "Replace with your Durga Puja photograph",
+      "title": "Durga Puja Celebration",
       "image": "/assets/uploads/1000390485.jpg",
-      "caption": "Upload an authentic Samity photograph in the admin editor."
+      "caption": ""
     },
     {
-      "title": "Replace with your Kali Puja photograph",
+      "title": "Kali Puja Celebration",
       "image": "/assets/uploads/1000390396.jpg",
-      "caption": "Use your own Kali Puja photograph here."
+      "caption": ""
     },
     {
-      "title": "Replace with a community moment",
+      "title": "Special Community Moment",
       "image": "/assets/uploads/1000392914.jpg",
-      "caption": "Add volunteers, cultural programmes or celebration moments."
+      "caption": ""
     },
     {
-      "title": "Celebration moment",
+      "title": "The Moment of Celebration",
       "image": "/assets/uploads/1000392915.jpg",
       "caption": ""
     }
