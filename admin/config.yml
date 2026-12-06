@@ -1,0 +1,86 @@
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/beleghata-bandhab-samity-website
+  branch: main
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+site_url: "https://beleghatabandhabsamity.in"
+display_url: "https://beleghatabandhabsamity.in"
+locale: "en"
+publish_mode: simple
+collections:
+  - name: website
+    label: Website Content
+    files:
+      - name: main
+        label: Main Website Content
+        file: data/content.json
+        format: json
+        fields:
+          - {label: Organisation name, name: brand_name, widget: string}
+          - {label: Tagline English, name: tagline_en, widget: string}
+          - {label: Tagline Bengali, name: tagline_bn, widget: string}
+          - {label: Home title English, name: hero_title_en, widget: string}
+          - {label: Home title Bengali, name: hero_title_bn, widget: string}
+          - {label: Home introduction English, name: hero_text_en, widget: text}
+          - {label: Home introduction Bengali, name: hero_text_bn, widget: text}
+          - {label: Home hero image, name: hero_image, widget: image}
+          - {label: History heading English, name: history_title_en, widget: string}
+          - {label: History heading Bengali, name: history_title_bn, widget: string}
+          - {label: History text English, name: history_text_en, widget: text}
+          - {label: History text Bengali, name: history_text_bn, widget: text}
+          - {label: Durga Puja heading English, name: durga_title_en, widget: string}
+          - {label: Durga Puja heading Bengali, name: durga_title_bn, widget: string}
+          - {label: Durga Puja text English, name: durga_text_en, widget: text}
+          - {label: Durga Puja text Bengali, name: durga_text_bn, widget: text}
+          - {label: Durga Puja image, name: durga_image, widget: image}
+          - {label: Kali Puja heading English, name: kali_title_en, widget: string}
+          - {label: Kali Puja heading Bengali, name: kali_title_bn, widget: string}
+          - {label: Kali Puja text English, name: kali_text_en, widget: text}
+          - {label: Kali Puja text Bengali, name: kali_text_bn, widget: text}
+          - {label: Kali Puja image, name: kali_image, widget: image}
+          - {label: Why partner heading English, name: usp_title_en, widget: string}
+          - {label: Why partner heading Bengali, name: usp_title_bn, widget: string}
+          - label: Why partner cards
+            name: usp_items
+            widget: list
+            fields:
+              - {label: Title English, name: title_en, widget: string}
+              - {label: Title Bengali, name: title_bn, widget: string}
+              - {label: Text English, name: text_en, widget: text}
+              - {label: Text Bengali, name: text_bn, widget: text}
+          - {label: Sponsor heading English, name: sponsor_title_en, widget: string}
+          - {label: Sponsor heading Bengali, name: sponsor_title_bn, widget: string}
+          - {label: Sponsor text English, name: sponsor_text_en, widget: text}
+          - {label: Sponsor text Bengali, name: sponsor_text_bn, widget: text}
+          - {label: Sponsor section image, name: sponsor_image, widget: image}
+          - {label: Sponsor button English, name: sponsor_cta, widget: string}
+          - {label: Sponsor button Bengali, name: sponsor_cta_bn, widget: string}
+          - {label: Membership heading English, name: membership_title_en, widget: string}
+          - {label: Membership heading Bengali, name: membership_title_bn, widget: string}
+          - {label: Membership text English, name: membership_text_en, widget: text}
+          - {label: Membership text Bengali, name: membership_text_bn, widget: text}
+          - {label: Gallery heading English, name: gallery_title_en, widget: string}
+          - {label: Gallery heading Bengali, name: gallery_title_bn, widget: string}
+          - label: Photo gallery
+            name: gallery_items
+            widget: list
+            fields:
+              - {label: Photo title, name: title, widget: string}
+              - {label: Photo, name: image, widget: image}
+              - {label: Caption, name: caption, widget: string, required: false}
+          - label: Videos (paste YouTube links)
+            name: video_items
+            widget: list
+            fields:
+              - {label: Video title, name: title, widget: string}
+              - {label: YouTube URL (recommended for long videos), name: youtube_url, widget: string, required: false}
+              - {label: Upload short video file (optional), name: video_file, widget: file, required: false}
+              - {label: Caption, name: caption, widget: string, required: false}
+          - {label: Contact heading English, name: contact_title_en, widget: string}
+          - {label: Contact heading Bengali, name: contact_title_bn, widget: string}
+          - {label: Address, name: address, widget: string}
+          - {label: Email, name: email, widget: string}
+          - {label: Facebook page URL, name: facebook_url, widget: string}
+          - {label: Footer note English, name: footer_note_en, widget: text}
+          - {label: Footer note Bengali, name: footer_note_bn, widget: text}
